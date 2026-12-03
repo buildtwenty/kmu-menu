@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-03T01:36:12+09:00",
+  "updated_at": "2026-12-04T05:53:10+09:00",
   "source": "https://www.kookmin.ac.kr/user/unLvlh/lvlhSpor/todayMenu/index.do",
   "restaurants": [
     {
@@ -834,7 +834,7 @@
           "meal": "석식",
           "items": [
             {
-              "name": "장조림버터밥 고구마롤 파인애플주스",
+              "name": "장조림버터밥 고구마롤 청귤주스",
               "price": 5500
             }
           ]
@@ -900,7 +900,7 @@
           "meal": "중식",
           "items": [
             {
-              "name": "BISTRO-K 치즈고깃집볶음밥",
+              "name": "BISTRO-K 치즈한라산볶음밥",
               "price": 6500
             }
           ]
