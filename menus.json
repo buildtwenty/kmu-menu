@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T00:17:42+09:00",
+  "fetched_at": "2026-12-16T18:26:41+09:00",
   "source": "https://www.kookmin.ac.kr/user/unLvlh/lvlhSpor/todayMenu/index.do",
   "restaurants": [
     {
@@ -1957,22 +1957,11 @@
         {
           "date": "2026-12-16",
           "corner": "5코너 GUKBAP.Chef",
-          "meal": "중식",
+          "meal": "중식/석식",
           "items": [
             {
               "name": "한우국밥 흰쌀밥 두부조림 멸치콩조림",
               "price": 6500
-            }
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "corner": "5코너 GUKBAP.Chef",
-          "meal": "석식",
-          "items": [
-            {
-              "name": "뚤배기불고기 흰쌀밥 김말이튀김 상추겉절이",
-              "price": 5500
             }
           ]
         },
@@ -4258,8 +4247,8 @@
           "meal": "중식",
           "items": [
             {
-              "name": "뚝배기숯불향오징어비빔밥 새알미역국 언양식바싹불고기 천사채마요샐러드 깍두기 양상추샐러드",
-              "price": 7500
+              "name": "뚝)설렁탕*면사리 데리야끼미트볼조림 봄동겉절이 요구르트/깍두기/쌀밥",
+              "price": 5300
             }
           ]
         }
