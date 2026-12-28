@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T09:24:07+09:00",
+  "fetched_at": "2026-12-28T09:40:30+09:00",
   "source": "https://www.kookmin.ac.kr/user/unLvlh/lvlhSpor/todayMenu/index.do",
   "restaurants": [
     {
@@ -6382,17 +6382,6 @@
     {
       "name": "생활관식당 정기식(생활관 A동 1층)",
       "menus": [
-        {
-          "date": "2026-12-06",
-          "corner": "석식",
-          "meal": "석식",
-          "items": [
-            {
-              "name": "고깃집된장찌개 쌀밥 미니메밀전병 건새우마늘쫑볶음 도시락김 깍두기",
-              "price": null
-            }
-          ]
-        },
         {
           "date": "2026-12-07",
           "corner": "석식",
