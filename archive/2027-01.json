@@ -1,6 +1,6 @@
 {
   "month": "2027-01",
-  "updated_at": "2026-12-29T12:29:40+09:00",
+  "updated_at": "2026-12-30T10:46:54+09:00",
   "source": "https://www.kookmin.ac.kr/user/unLvlh/lvlhSpor/todayMenu/index.do",
   "restaurants": [
     {
@@ -23,8 +23,19 @@
           "meal": "중식",
           "items": [
             {
-              "name": "뚝)고깃집된장찌개 쌀밥 푸딩계란찜 후랑크야채볶음 물파래무생채 배추김치 그린샐러드",
-              "price": 7000
+              "name": "뚝)된장찌개 쌀밥 고추장제육볶음 야채계란찜 물파래무생채 배추김치 그린샐러드",
+              "price": 7500
+            }
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "corner": "채식 중식",
+          "meal": "중식",
+          "items": [
+            {
+              "name": "치킨까스*양념S 검정깨밥 크림스프 콘샐러드/청귤주스",
+              "price": 5500
             }
           ]
         }
