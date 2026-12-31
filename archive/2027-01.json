@@ -1,6 +1,6 @@
 {
   "month": "2027-01",
-  "updated_at": "2026-12-30T10:46:54+09:00",
+  "updated_at": "2026-12-31T10:31:09+09:00",
   "source": "https://www.kookmin.ac.kr/user/unLvlh/lvlhSpor/todayMenu/index.do",
   "restaurants": [
     {
@@ -13,7 +13,7 @@
           "items": [
             {
               "name": "뚝)쇠고기왕만둣국 매콤야채전 한식잡채 약과/깍두기/쌀밥",
-              "price": 5300
+              "price": 5500
             }
           ]
         },
